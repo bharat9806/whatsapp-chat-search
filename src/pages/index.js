@@ -1,24 +1,58 @@
 import React from "react";
 import MainLayout from "../layout/main";
+
+import Head from "next/head";
+
 import "./styles.scss";
 
 const HomePage = () => {
   return (
     <MainLayout>
-      {/* Hero Section */}
+      <Head>
+        <title>Chat Search - Find Messages in Your Chat History</title>
+        <meta
+          name="description"
+          content="Easily search through your WhatsApp and Instagram chat history. Upload your chat files and instantly find any message."
+        />
+        <meta
+          name="keywords"
+          content="Chat Search, WhatsApp chat search, Instagram chat search, chat archive search, search chat history, message finder, chat history tool"
+        />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta name="author" content="Chat Search Team" />
+
+        <meta property="og:title" content="Chat Search - Find Messages in Your Chat History" />
+        <meta property="og:description" content="Upload and search through your WhatsApp and Instagram chat history effortlessly." />
+        <meta property="og:url" content="https://chat-search-app.vercel.app/" />
+        <meta property="og:type" content="website" />
+
+        <link rel="icon" href="/favicon.ico" />
+        <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+
+        <script type="application/ld+json">
+          {JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "WebApplication",
+            "name": "Chat Search",
+            "url": "https://chat-search-app.vercel.app/",
+            "description": "Upload and search through your WhatsApp and Instagram chat history effortlessly.",
+            "image": "https://chat-search-app.vercel.app/og-image.jpg",
+            "creator": {
+              "@type": "Person",
+              "name": "Chat Search Team"
+            }
+          })}
+        </script>
+      </Head>
       <section className="hero-section">
         <div className="hero-content">
           <h1>Chat Search App</h1>
           <p>
             Easily search through your chat history and find any message instantly.
           </p>
-          <a className="hero-button" href="/upload">
-            Get Started
-          </a>
         </div>
       </section>
 
-      {/* How It Works Section */}
       <section className="how-it-works">
         <h2>How It Works</h2>
         <div className="steps-container">
@@ -41,7 +75,6 @@ const HomePage = () => {
         </div>
       </section>
 
-      {/* Features Section */}
       <section className="features-section">
         <h2>Why Choose Us?</h2>
         <div className="feature-container">
@@ -60,7 +93,6 @@ const HomePage = () => {
         </div>
       </section>
 
-      {/* About Section */}
       <section className="about-section">
         <h2>About Chat Search App</h2>
         <p>
@@ -74,15 +106,11 @@ const HomePage = () => {
         </p>
       </section>
 
-      {/* Call to Action Section */}
       <section className="cta-section">
         <h2>Ready to Find Your Chats?</h2>
         <p>
           Get started by uploading your chat files. Click the button below to head over to the upload page.
         </p>
-        <a className="cta-button" href="/upload">
-          Upload Now
-        </a>
       </section>
     </MainLayout>
   );
